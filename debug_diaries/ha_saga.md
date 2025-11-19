@@ -13,8 +13,8 @@ What I eneded up with is detailed below:
   5
   6 platform_api_key=('ACTIVE_KEY')
   7 standby_api_key=('STANDBY_KEY')
-  8 platform_address = ('10.231.0.169')
-  9 standby_address = ('10.231.0.160')
+  8 platform_address = ('IP')
+  9 standby_address = ('IP')
  10 conn = http.client.HTTPSConnection(f"{platform_address}", context=http.client.ssl._create_unverified_context())
  11 standby_conn = http.client.HTTPSConnection(f"{standby_address}", context=http.client.ssl._create_unverified_context())
  12 #ACTIVE
